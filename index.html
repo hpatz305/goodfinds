@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Personalized product discovery: a Goodfinds prototype.">
-<title>Goodfinds — Good finds. Found for you.</title>
+<title>Goodfinds — Good finds. For you.</title>
 <style>
 :root{--paper:#f7f7f2;--white:#fff;--ink:#202821;--muted:#637068;--line:#dfe4da;--green:#284c36;--lime:#d6e8b2;--sage:#e5eadc;--r:16px;--shadow:0 14px 40px #15291912}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #7c9e5d;outline-offset:3px}button:disabled{cursor:not-allowed;opacity:.5}a{color:inherit}h1,h2,h3,p{margin:0}.wrap{max-width:1392px;margin:auto;padding:0 44px}
@@ -24,7 +24,7 @@ dialog{position:fixed;border:1px solid var(--line);border-radius:22px;background
 <button class="profile" id="profile">My taste</button>
 </div></header>
 <main class="wrap">
-<section class="hero" aria-label="Goodfinds introduction" id="hero"><div><h1>Good finds.<br><span>Found for you.</span></h1><p>Discover good things at better prices.</p></div><div class="hero-right"><h2>Make it yours.</h2><p id="tasteSummary">Choose what you're into. We'll surface finds that fit your taste.</p><button class="primary" id="customize">Customize my feed</button></div></section>
+<section class="hero" aria-label="Goodfinds introduction" id="hero"><div><h1>Good finds.<br><span>For you.</span></h1><p>Discover good things at better prices.</p></div><div class="hero-right"><h2>Make it yours.</h2><p id="tasteSummary">Choose what you're into. We'll surface finds that fit your taste.</p><button class="primary" id="customize">Customize my feed</button></div></section>
 <div class="chips" id="categories" aria-label="Product categories"></div>
 <section aria-label="Product feed"><div class="feedheading"><div><h2 id="heading">Picked for you</h2><p id="subtitle">Illustrative deals in your personalized mix.</p></div><div class="sort"><label for="sort">Sort by</label><select id="sort"><option value="recommended">For you</option><option value="discount">Biggest savings</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div></div><div id="grid" class="grid"></div></section>
 <footer><div><strong>goodfinds.</strong> — Find things worth buying.</div><div>Prototype · Example imagery and fictional prices, no live retailer links.</div></footer>
